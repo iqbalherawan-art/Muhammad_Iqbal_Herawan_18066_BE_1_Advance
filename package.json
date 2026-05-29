@@ -1,0 +1,28 @@
+{
+  "name": "mission_be_intermediate2",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iqbalherawan-art/Mission_1_FE_Intermediate.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/iqbalherawan-art/Mission_1_FE_Intermediate/issues"
+  },
+  "homepage": "https://github.com/iqbalherawan-art/Mission_1_FE_Intermediate#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mysql2": "^3.22.4",
+    "nodemon": "^3.1.14"
+  }
+}
