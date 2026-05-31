@@ -1,28 +1,47 @@
 import express from "express";
 
 import {
-    getAllMovies,
-    getMovieById,
-    createMovie,
-    updateMovie,
-    deleteMovie,
+  getAllMovies,
+  getMovieById,
+  createMovie,
+  updateMovie,
+  deleteMovie,
 } from "../controllers/movieController.js";
+
+import {
+  authenticateToken,
+} from "../middlewares/authMiddleware.js";
 
 const router = express.Router();
 
-// GET ALL
-router.get("/", getAllMovies);
+router.get(
+  "/",
+  authenticateToken,
+  getAllMovies
+);
 
-// GET BY ID
-router.get("/:id", getMovieById);
+router.get(
+  "/:id",
+  authenticateToken,
+  getMovieById
+);
 
-// CREATE
-router.post("/", createMovie);
+router.post(
+  "/",
+  authenticateToken,
+  createMovie
+);
 
-// UPDATE
-router.patch("/:id", updateMovie);
+router.put(
+  "/:id",
+  authenticateToken,
+  updateMovie
+);
 
-// DELETE
-router.delete("/:id", deleteMovie);
+router.delete(
+  "/:id",
+  authenticateToken,
+  deleteMovie
+);
 
 export default router;

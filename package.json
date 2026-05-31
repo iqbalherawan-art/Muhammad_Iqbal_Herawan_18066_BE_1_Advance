@@ -19,10 +19,15 @@
   },
   "homepage": "https://github.com/iqbalherawan-art/Mission_1_FE_Intermediate#readme",
   "dependencies": {
+    "bcrypt": "^6.0.0",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.1.1",
     "mysql2": "^3.22.4",
-    "nodemon": "^3.1.14"
+    "nodemailer": "^8.0.10",
+    "nodemon": "^3.1.14",
+    "uuid": "^14.0.0"
   }
 }
